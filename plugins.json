@@ -1,7 +1,7 @@
 [
   {
     "iconUrl": "https://anilife01.tv/favicon-32x32.png",
-    "fileHash": "sha256-a051d2923adc0838cbb59dd297549e95869a2b5d7a6001a833f009d4a1892d84",
+    "fileHash": "sha256-3b14fbd0a90c5781b66ada8490283d1aec8b012bad07b5015b1933cd8d3ca1b9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 48223,
@@ -14,15 +14,15 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "AnilifeProvider",
     "description": "애니메이션 한글 자막 제공",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/AnilifeProvider-v704-a051d2923adc.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/AnilifeProvider-v705-3b14fbd0a90c.cs3",
     "name": "AnilifeProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/CUTVProvider/biglogo.png",
-    "fileHash": "sha256-a8454091f66f7ab3a99d3381b0de7c47609c6162e898683fcd8cce3974a2c316",
+    "fileHash": "sha256-ffbd7010b4ddd4568f5fa8b4d438a3be1a05395a606d8192eb234e4f9a9762b8",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 32469,
@@ -34,15 +34,15 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "CUTVProvider",
     "description": "스포츠 생중계 제공",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/CUTVProvider-v704-a8454091f66f.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/CUTVProvider-v705-ffbd7010b4dd.cs3",
     "name": "CUTVProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/DaddyLive/live-streaming.png",
-    "fileHash": "sha256-d830532a22029eaf264b7653b215a8c4bf246c71c6a8cce4357171e112419b8c",
+    "fileHash": "sha256-c3fc1a5d9e026d4af8b869c4193f14c08a64b04f2c4013342d224979c05cf96b",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 134239,
@@ -53,17 +53,17 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "DaddyLive",
     "description": "Live TV from DaddyLive. You might need a VPN",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/DaddyLive-v704-d830532a2202.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/DaddyLive-v705-c3fc1a5d9e02.cs3",
     "name": "DaddyLive"
   },
   {
-    "fileHash": "sha256-12d0bbbc445106c3eb2dfe47d4c0a437b11b58a5a907baaab81f9a2448703d95",
+    "fileHash": "sha256-3858bdbf10426d822ccb18872d51f65415e50359a9c0e5306f167b66dd4b078d",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
-    "fileSize": 1551125,
+    "fileSize": 1551090,
     "status": 1,
     "language": "en",
     "authors": [
@@ -72,15 +72,15 @@
     "tvTypes": [
       "Other"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "Elevate",
     "description": "Enhance CloudStream",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/Elevate-v704-12d0bbbc4451.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/Elevate-v705-3858bdbf1042.cs3",
     "name": "Elevate"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/KKTVProvider/KKTV.jpg",
-    "fileHash": "sha256-cdf4c40a302a24f1f076a2d66f9a6f9ebf335efac2b57bf256bf7f9ca9f79293",
+    "fileHash": "sha256-e9af0940173afc052102df722eb1c9058629a97db1b57b9042ac7dab054ac418",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 28390,
@@ -92,15 +92,15 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "KKTVProvider",
     "description": "스포츠 생중계 제공",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/KKTVProvider-v704-cdf4c40a302a.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/KKTVProvider-v705-e9af0940173a.cs3",
     "name": "KKTVProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/KotbcProvider/ktblogo.png",
-    "fileHash": "sha256-e111a15773ef7466af0b2d2cbe8f05170955e66c44a5bf54f7c492f6e17a2ad6",
+    "fileHash": "sha256-cddb87c618a2d14b014e681e95d40236f5fcd499f4f68f76536a1feb0edbf372",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 49308,
@@ -115,18 +115,18 @@
       "AsianDrama",
       "Anime"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "KotbcProvider",
     "description": "한국 드라마 및 TV 프로그램 다시보기 제공",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/KotbcProvider-v704-e111a15773ef.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/KotbcProvider-v705-cddb87c618a2.cs3",
     "name": "KotbcProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/LinkkfProvider/linktv.png",
-    "fileHash": "sha256-02091961ce1b5c765364bd7bc91845623cb3775ba3824564e356990cba3e0681",
+    "fileHash": "sha256-707eab84588a84aab224dc000a561b7838fcd629b2d5efd13a8d51fbb8d5091f",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
-    "fileSize": 24994,
+    "fileSize": 24993,
     "status": 1,
     "language": "ko",
     "authors": [
@@ -136,15 +136,15 @@
       "Movie",
       "TvSeries"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "LinkkfProvider",
     "description": "애니메이션 한글 자막 제공",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/LinkkfProvider-v704-02091961ce1b.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/LinkkfProvider-v705-707eab84588a.cs3",
     "name": "LinkkfProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/MoviekingProvider/image-4.png",
-    "fileHash": "sha256-dceae47042dfddb0ed7c65ef597c231ed5539211a8d2a36a1f9e0b3227781464",
+    "fileHash": "sha256-0ce37b9a6f164639281e36e917ce8a5d7816b60b1c588aed5b0a223191264eb5",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 59929,
@@ -159,15 +159,15 @@
       "AsianDrama",
       "Anime"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "MoviekingProvider",
     "description": "한국 드라마 및 TV 프로그램 다시보기 제공",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/MoviekingProvider-v704-dceae47042df.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/MoviekingProvider-v705-0ce37b9a6f16.cs3",
     "name": "MoviekingProvider"
   },
   {
     "iconUrl": "https://ani.ohli24.com/img/logo@2x.png",
-    "fileHash": "sha256-00e7795bb965296fa3d8c1d424b8645472c8e9825107255ef2a8e6d230b04888",
+    "fileHash": "sha256-0415e1a01f8a10fb044b2a9ebeb6ef823d7f49bf7e4d220d9ec39c3b83c1af04",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 46936,
@@ -180,15 +180,15 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "OHLI24",
     "description": "Anime and movies with Korean subtitles only (no Korean audio)",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/OHLI24-v704-00e7795bb965.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/OHLI24-v705-0415e1a01f8a.cs3",
     "name": "OHLI24"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/Streamed/faviconV2.png",
-    "fileHash": "sha256-d5546d34c68bf543bf6f97e5dad948cc762a67da78d9da8623adf0a92e11280f",
+    "fileHash": "sha256-572dcda66b2cc991e9b4a960c8b14e0789691e18578dae5039da5b5a5e2147c9",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 32547,
@@ -200,15 +200,15 @@
     "tvTypes": [
       "Live"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "Streamed",
     "description": "Live Sports",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/Streamed-v704-d5546d34c68b.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/Streamed-v705-572dcda66b2c.cs3",
     "name": "Streamed"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/0dfe09d8d6df0f32fd8369530187538114e94fd7/StremioC/stremio.png",
-    "fileHash": "sha256-02e49bedb9e50badb1b65df7552f24c15ef515d1fab95fc39d64c86bf87c191b",
+    "fileHash": "sha256-f17a7bcb576c60e87c08d7e0034f40a9462da34c31f03c60acad628d5f3bf2b6",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 937363,
@@ -221,15 +221,15 @@
       "TvSeries",
       "Movie"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "StremioC",
     "description": "StremioC Allow you to use all addons",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/StremioC-v704-02e49bedb9e5.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/StremioC-v705-f17a7bcb576c.cs3",
     "name": "StremioC"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/SyncCS/cloud-sync.png",
-    "fileHash": "sha256-975a40ef3e7d5b4babc24476de105953ae584770ba4bc710b4a2ac37c6b9d802",
+    "fileHash": "sha256-f37bda04af639b86c8e0c1c8059bdcadac969cc2e72541ffaaae86529d182a80",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 244444,
@@ -241,15 +241,15 @@
     "tvTypes": [
       "Other"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "SyncCS",
     "description": "Encrypt and synchronize CloudStream settings and watch history through a private GitHub repository",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/SyncCS-v704-975a40ef3e7d.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/SyncCS-v705-f37bda04af63.cs3",
     "name": "SyncCS"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/TvchakProvider/logo.png",
-    "fileHash": "sha256-99798f68a8c22877d3b4da6244c79368c9a802494846c6abb977c0b7f6921cad",
+    "fileHash": "sha256-8d9ffc701d243c059bef88c17f3f06814a0ef10ee1ede76e5812ac517f2c44ed",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 39442,
@@ -264,15 +264,15 @@
       "AsianDrama",
       "Anime"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "TvchakProvider",
     "description": "한국 드라마 및 TV 프로그램 다시보기 제공",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/TvchakProvider-v704-99798f68a8c2.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/TvchakProvider-v705-8d9ffc701d24.cs3",
     "name": "TvchakProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/TVMONProvider/111.png",
-    "fileHash": "sha256-30981e49beb9693be46622440c8df0ad4e1f31e5871407088131fda95ac2f644",
+    "fileHash": "sha256-a06bd8e2ab0a05affd83813006e99409d47012352cf3d3fd48e50dff22f4d116",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 61846,
@@ -287,15 +287,15 @@
       "AsianDrama",
       "Anime"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "TVMONProvider",
     "description": "한국 드라마 및 TV 프로그램 다시보기 제공",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/TVMONProvider-v704-30981e49beb9.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/TVMONProvider-v705-a06bd8e2ab0a.cs3",
     "name": "TVMONProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/TVWikiProvider/logo.png",
-    "fileHash": "sha256-cc5088996969a9e884448a8ae731315c5ceda9b52f419b64950e69fcaaae02e5",
+    "fileHash": "sha256-a3dfb21ba12341e1a7dafb2b08438a358a3e67ef25fa2cef3c30ea10569f9e03",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 64088,
@@ -310,15 +310,15 @@
       "AsianDrama",
       "Anime"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "TVWikiProvider",
     "description": "한국 드라마 및 TV 프로그램 다시보기 제공",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/TVWikiProvider-v704-cc5088996969.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/TVWikiProvider-v705-a3dfb21ba123.cs3",
     "name": "TVWikiProvider"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/Ultima%20Evo/UltimaBeta.jpg",
-    "fileHash": "sha256-ac8ea372e81901f7888efd8563c132b36e4a89c4b3758fe6f6ea51d812173a56",
+    "fileHash": "sha256-ae2f88440f6aef56f9e84303052e48b3455b0a6044ff40e2f06a7c0d1d9f265c",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 73362,
@@ -332,15 +332,15 @@
       "Live",
       "Other"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "Ultima Evo",
     "description": "All in one Catalogs",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/Ultima%20Evo-v704-ac8ea372e819.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/Ultima%20Evo-v705-ae2f88440f6a.cs3",
     "name": "Ultima Evo"
   },
   {
     "iconUrl": "https://raw.githubusercontent.com/hsp1020/TestPlugins/refs/heads/master/YouTube/Youtube_logo.png",
-    "fileHash": "sha256-d4d4df70d38b97ddf5c26dfefd275ccf565f910262969e5d99156c7efd6b4005",
+    "fileHash": "sha256-68dd7722a24fbf6308e42f88bfbb6efc9d459401e5b20829f0c9762091643695",
     "apiVersion": 1,
     "repositoryUrl": "https://github.com/hsp1020/TestPlugins-build",
     "fileSize": 337531,
@@ -353,10 +353,10 @@
       "Live",
       "TvSeries"
     ],
-    "version": 704,
+    "version": 705,
     "internalName": "YouTube",
     "description": "Watch Youtube in Cloudstream",
-    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/YouTube-v704-d4d4df70d38b.cs3",
+    "url": "https://raw.githubusercontent.com/hsp1020/TestPlugins-build/builds/YouTube-v705-68dd7722a24f.cs3",
     "name": "YouTube"
   }
 ]
